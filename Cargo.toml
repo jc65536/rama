@@ -20,6 +20,7 @@ rustdoc-args = ["--cfg", "docsrs"]
 [workspace]
 members = [
     ".",
+    "ffi/rama-roto",
     "fuzz",
     "rama-cli",
     "rama-core",
