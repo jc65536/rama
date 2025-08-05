@@ -12,7 +12,21 @@ authors.workspace = true
 rust-version.workspace = true
 
 [dependencies]
+rama-core.workspace = true
+rama-http.workspace = true
+rama-http-backend.workspace = true
+rama-net.workspace = true
+rama-tcp.workspace = true
+rama-utils.workspace = true
 roto = "0.5.0"
+tracing.workspace = true
+tracing-subscriber = { workspace = true, features = ["env-filter"] }
+tokio.workspace = true
+serde_json.workspace = true
+rama = { version = "0.3.0-alpha.1", path = "../..", features = ["http-full"]}
 
 [lints]
 workspace = true
+
+[[example]]
+name = "http_listener_hello"

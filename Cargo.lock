@@ -3547,7 +3547,18 @@ dependencies = [
 name = "rama-roto"
 version = "0.3.0-alpha.3"
 dependencies = [
+ "rama",
+ "rama-core",
+ "rama-http",
+ "rama-http-backend",
+ "rama-net",
+ "rama-tcp",
+ "rama-utils",
  "roto",
+ "serde_json",
+ "tokio",
+ "tracing",
+ "tracing-subscriber",
 ]
 
 [[package]]

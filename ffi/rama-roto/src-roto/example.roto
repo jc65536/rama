@@ -1,7 +1,3 @@
-filtermap within_range(range: AddrRange, ip: IpAddr) {
-    if range.contains(ip) {
-        accept ip
-    } else {
-        reject
-    }
+filtermap hello(req: Request) {
+    accept { member: 0 };
 }
